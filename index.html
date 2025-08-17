@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment</title>
+</head>
+<body>
+  <button onclick="showName()">Click Me</button>
+
+  <script>
+    function showName() {
+      alert("Hello World");
+    }
+
+
+
+    let value = 42; 
+    console.log("Number value:", value);
+    value = "Now I'm a string"; 
+    console.log("String value:", value);
+
+
+
+
+
+    function addNumbers(a, b) {
+      console.log("Sum:", a + b);
+    }
+    addNumbers(5, 7);
+
+
+
+
+
+    let num = -3;
+    if (num > 0) {
+      console.log(num, "is positive");
+    } else if (num < 0) {
+      console.log(num, "is negative");
+    } else {
+      console.log(num, "is zero");
+    }
+
+
+
+
+
+    for (let i = 1; i <= 10; i++) {
+      console.log("For loop:", i);
+    }
+
+
+
+
+
+
+    let j = 10;
+    while (j >= 1) {
+      console.log("While loop:", j);
+      j--;
+    }
+
+
+
+
+
+
+    let color = "green";
+    switch (color) {
+      case "red":
+        console.log("Color is red");
+        break;
+      case "green":
+        console.log("Color is green");
+        break;
+      case "blue":
+        console.log("Color is blue");
+        break;
+      default:
+        console.log("Color is something else");
+    }
+
+
+
+
+
+
+    let notANumber = 0 / 0; 
+    let nullValue = null;
+    let undefinedValue;
+    console.log("NaN:", notANumber, "Null:", nullValue, "Undefined:", undefinedValue);
+
+
+
+
+
+
+    function convertToNumber(str) {
+      let result = Number(str);
+      console.log("Converted:", result);
+      if (isNaN(result)) {
+        console.log("That is NaN");
+      }
+    }
+    convertToNumber("123");
+    convertToNumber("abc");
+
+
+
+
+
+
+    let person = { name: "Ali", age: 25 };
+    console.log("Non-existing property:", person.address);
+
+
+
+
+
+
+    function noReturn() {
+      console.log("I don’t return anything");
+    }
+    let result = noReturn();
+    console.log("Result of noReturn():", result);
+
+
+
+
+
+
+    let numberToCheck = 8;
+    if (numberToCheck > 0) {
+      if (numberToCheck % 2 === 0) {
+        console.log(numberToCheck, "is positive and even");
+      } else {
+        console.log(numberToCheck, "is positive but odd");
+      }
+    } else {
+      console.log(numberToCheck, "is not positive");
+    }
+
+
+
+
+
+
+
+    let sum = 0;
+    for (let k = 1; k <= 100; k++) {
+      sum += k;
+    }
+    console.log("Sum from 1 to 100:", sum);
+  </script>
+</body>
+</html>
